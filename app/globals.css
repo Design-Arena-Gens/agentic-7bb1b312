@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  min-height: 100vh;
+  background-image: radial-gradient(circle at 6% 18%, rgba(99, 102, 241, 0.12), transparent 45%), radial-gradient(circle at 90% 12%, rgba(14, 227, 203, 0.18), transparent 55%), radial-gradient(circle at 75% 80%, rgba(20, 117, 255, 0.22), transparent 52%);
+}
+
+.noise {
+  position: fixed;
+  inset: -50px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180' viewBox='0 0 180 180'%3E%3Crect fill='%23020816' width='180' height='180'/%3E%3Cg fill-opacity='0.03'%3E%3Cpath fill='%23fff' d='M0 0h90v90H0zM90 90h90v90H90z'/%3E%3Cpath d='M0 90h90v90H0zM90 0h90v90H90z'/%3E%3C/g%3E%3C/svg%3E");
+  opacity: 0.6;
+  pointer-events: none;
+  mix-blend-mode: soft-light;
+  z-index: 0;
+}
+
+.grad-bar {
+  background: linear-gradient(120deg, rgba(20, 117, 255, 0.7), rgba(14, 227, 203, 0.7));
+}
